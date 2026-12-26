@@ -262,15 +262,15 @@ The full project documentation (121 pages) is available in the [`docs/`](docs/) 
 
 ## 👥 Team
 
-| # | Name | ID | Major | Email |
-|---|---|---|---|---|
-| 1 | Youssef Hassan Ahmed | 202100152 | Data Science | youssef_h10152@cic-cairo.com |
-| 2 | Ibrahim Gerges Mousa | 202100097 | Data Science | ibraim_g10097@cic-cairo.com |
-| 3 | Eslam Ashraf Abdelaziz | 202300201 | Data Science | eslam_a00201@cic-cairo.com |
-| 4 | Eslam Mostafa Abdelmoamen | 202300716 | Cloud Computing | eslam_m00716@cic-cairo.com |
-| 5 | Essam Alaaeldein Alihamdy | 202100291 | Cloud Computing | essam_a10291@cic-cairo.com |
-| 6 | Alia Ezzat Ali | 202100412 | Cloud Computing | alia_e10412@cic-cairo.com |
-| 7 | Ibrahim Abdallah Ibrahim | 202100472 | Cloud Computing | ibrahim_a10475@cic-cairo.com |
+| # | Name | Major |
+|---|---|---|
+| 1 | Youssef Hassan Ahmed | Data Science |
+| 2 | Ibrahim Gerges Mousa | Data Science |
+| 3 | Eslam Ashraf Abdelaziz | Data Science |
+| 4 | Eslam Mostafa Abdelmoamen | Cloud Computing |
+| 5 | Essam Alaaeldein Alihamdy | Cloud Computing |
+| 6 | Alia Ezzat Ali | Cloud Computing |
+| 7 | Ibrahim Abdallah Ibrahim | Cloud Computing |
 
 **Supervised by:** Dr. Sara Abdelghafar, Assistant Professor of Computer Science — CIC Cairo
 
